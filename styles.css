@@ -14,23 +14,32 @@ body {
     color: #FFFFFF;
     font-family: Arial, sans-serif;
     margin: 0;
+    padding: 20px;
     min-height: 100vh;
-    text-align: center;
+    overflow-x: hidden;
 }
 
-/* Botón */
+h1 {
+    font-size: clamp(26px, 6vw, 40px);
+}
+
+p {
+    font-size: clamp(16px, 4vw, 20px);
+    line-height: 1.7;
+}
+
 #botonMusica {
     display: block;
-    margin: 40px auto 0 auto;
+    margin: 40px auto 0;
+    font-size: 20px;
+    padding: 16px 30px;
+    max-width: 100%;
+}
 
-    font-size: 22px;
-    padding: 18px 40px;
-    background-color: #FFFFFF;
-    color: #000000;
-    border: none;
-    border-radius: 12px;
-    cursor: pointer;
-    transition: transform 0.3s ease;
+.gif-carta {
+    display: block;
+    height: auto;
+    margin: 20px auto;
 }
 
 #botonMusica:hover {
@@ -38,5 +47,5 @@ body {
 }
 
 .texto-centrado {
-    text-align: center;
+    text-align: justify;
 }
