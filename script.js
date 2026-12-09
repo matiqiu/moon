@@ -20,3 +20,31 @@ document.addEventListener("DOMContentLoaded", () => {
     });
 
 });
+
+const formulario = document.getElementById("formularioAcceso");
+const palabraSecreta = document.getElementById("palabraSecreta");
+const pantallaAcceso = document.getElementById("pantallaAcceso");
+const contenidoCarta = document.getElementById("contenidoCarta");
+const mensajeError = document.getElementById("mensajeError");
+
+// Define aquí tu palabra secreta
+const clave = "celeste";
+
+formulario.addEventListener("submit", function (e) {
+    e.preventDefault();
+
+    const palabraIngresada = palabraSecreta.value.trim();
+
+    if (palabraIngresada.toLowerCase() === clave.toLowerCase()) {
+
+        pantallaAcceso.style.display = "none";
+        contenidoCarta.style.display = "block";
+
+    } else {
+
+        mensajeError.textContent = "nonono";
+        palabraSecreta.value = "";
+        palabraSecreta.focus();
+
+    }
+});

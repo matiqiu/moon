@@ -8,9 +8,31 @@
 </head>
 <body>
 
-<button id="botonMusica">
-    play
-</button>
+    <!-- Pantalla de acceso -->
+    <div id="pantallaAcceso">
+        <h2>🌛</h2>
+        <p>ingresa el color favorito de el..</p>
+
+        <form id="formularioAcceso">
+            <input
+                type="text"
+                id="palabraSecreta"
+                placeholder=""
+                autocomplete="off"
+                required
+            >
+
+            <button type="submit">entrar</button>
+        </form>
+
+        <p id="mensajeError"></p>
+    </div>
+
+<main id="contenidoCarta" style="display: none;">
+
+    <button id="botonMusica">
+        play
+    </button>
 
 <br>
 <br>
@@ -20,7 +42,8 @@
     hola gatita, no sé muy bien por dónde empezar, ni siquiera sé si existen palabras suficientes para expresar todo lo que llevo dentro. Supongo que hay sentimientos que son demasiado grandes para caber en una carta, pero aun así quiero intentarlo, porque hay cosas que mereces saber y otras que necesito decirte antes de despedirme.
 Nunca imagine que alguien llegaría a mi vida de la manera en que lo hiciste tú. Mi plan era estar solo, darme tiempo para mí, aprender a estar conmigo mismo y no buscar nada ni a nadie. Pero apareciste tú, sin que te estuviera buscando, y de alguna manera cambiaste todos mis planes. Llegaste y sin darme cuenta empezaste a convertirte en una parte de mi vida que jamás imagine necesitar tanto.
 Me enamore de ti de una manera que no sabía que era posible. Te he mirado de millones de maneras y te he amado en cada una de ellas. No sabía si cada día te ponías más hermosa o si simplemente yo me volvía más loco por ti. Me enamoré de tu carita, de tus ojos, de tu sonrisa, de tus gestos, de tus pequeñas particularidades y hasta de esas cosas que quizás tú nunca notaste, pero que para mí siempre fueron especiales. Me enamoré de ti en tus días buenos, en tus días difíciles, en tus momentos de alegría y también en aquellos en los que quizás no te sentías tan bien contigo misma.
-Cada momento contigo fue inolvidable. Desde los más grandes hasta los más pequeños, porque aprendí que no se necesita hacer algo extraordinario para ser feliz cuando estás con la persona que quieres. A veces bastaba con tenerte cerca, escucharte, mirarte o simplemente saber que estabas ahí. Si pudiera guardar algunos momentos de mi vida para volver a vivirlos una y otra vez, muchos de ellos serían contigo.
+Cada momento contigo fue inolvidable. Desde los más grandes hasta los más pequeños, porque aprendí que no se necesita hacer algo extraordinario para ser feliz cuando estás con la persona que quieres. A veces bastaba con tenerte cerca, escucharte, mirarte o simplemente saber que estabas ahí. 
+Si pudiera guardar algunos momentos de mi vida para volver a vivirlos una y otra vez, muchos de ellos serían contigo. Y hay un día en particular que voy a guardar con muchisimo cariño, el último que te vi, y no es por eso, es porque literal ese día la chica de la que estaba enamorado aceptó ser mi polola, no alcance a explicarte lo emocionado y feliz que me hiciste.
 Quizás nunca te lo dije, pero tuviste una versión de mí que nunca nadie tuvo y que nadie tendrá jamás, porque ni yo mismo sabía que existía. Contigo descubrí sentimientos, ilusiones, sueños y maneras de amar que desconocía por completo. Sacastw de mí cosas que ni siquiera sabía que llevaba dentro. Y aunque sé que todavía tengo muchísimo que aprender sobre el amor, quería aprenderlo estando contigo. quería equivocarme, crecer, mejorar, descubrir y construir a tu lado. Queria que fuéramos nosotros quienes aprendiéramos a querernos cada día un poquito mejor.
 Me enamoré tanto de ti que me quitaste las ganas de conocer a alguien más. No porque creyera que fueras una persona perfecta, sino porque, con todas tus virtudes y defectos, eras la persona con la que quería intentarlo todo. Eras todo lo que mi alma llevaba tanto tiempo buscando, incluso antes de saber que te estaba buscando a ti. Fuiste la única persona con la que quise imaginarlo todo.
 Porque amores como tú no se encuentran dos veces en esta vida, y conexiones como la nuestra tampoco suceden todos los días. Al menos, yo se que lo que vivimos tendra siempre un lugar irrepetible en mi corazón.
@@ -54,6 +77,8 @@ Con todo el amor que alguna vez tuve para darte, matiqiu 🌛
     <audio id="musica" loop>
     <source src="assets/I_Wanna_Be.mp3" type="audio/mpeg">
 </audio>
+        
+</main>
 
     <script src="script.js"></script>
 </body>
