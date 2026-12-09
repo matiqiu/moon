@@ -27,15 +27,15 @@ const pantallaAcceso = document.getElementById("pantallaAcceso");
 const contenidoCarta = document.getElementById("contenidoCarta");
 const mensajeError = document.getElementById("mensajeError");
 
-// Define aquí tu palabra secreta
 const clave = "celeste";
 
 formulario.addEventListener("submit", function (e) {
     e.preventDefault();
 
-    const palabraIngresada = palabraSecreta.value.trim();
+    const palabraIngresada = palabraSecreta.value.trim().toLowerCase();
+    const correcta = clave.toLowerCase();
 
-    if (ingresada === correcta) {
+    if (palabraIngresada === correcta) {
 
         mensajeError.textContent = "";
 
