@@ -35,7 +35,9 @@ formulario.addEventListener("submit", function (e) {
 
     const palabraIngresada = palabraSecreta.value.trim();
 
-    if (palabraIngresada.toLowerCase() === clave.toLowerCase()) {
+    if (ingresada === correcta) {
+
+        mensajeError.textContent = "";
 
         pantallaAcceso.style.display = "none";
         contenidoCarta.style.display = "block";
@@ -43,6 +45,7 @@ formulario.addEventListener("submit", function (e) {
     } else {
 
         mensajeError.textContent = "nonono";
+
         palabraSecreta.value = "";
         palabraSecreta.focus();
 
